@@ -1,0 +1,284 @@
+/* CONFIGURACION GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* COLORES */
+:root {
+    --negro: #111111;
+    --dorado: #c9a45c;
+    --blanco: #ffffff;
+}
+
+/* MENU */
+
+header {
+    background: #080808;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: var(--dorado);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--dorado);
+}
+
+/* PORTADA */
+
+.hero {
+    min-height: 600px;
+
+    background:
+    linear-gradient(#0009, #0009),
+    url("img/portada.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.subtitulo {
+    color: var(--dorado);
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--dorado);
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+/* BOTONES */
+
+.boton {
+    display: inline-block;
+    background: var(--dorado);
+    color: #111;
+    padding: 16px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* SERVICIOS */
+
+.servicios {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 36px;
+    margin-bottom: 45px;
+}
+
+.contenedor-servicios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.tarjeta {
+    background: #1d1d1d;
+    padding-bottom: 25px;
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.tarjeta h3 {
+    color: var(--dorado);
+    margin: 20px 0 10px;
+}
+
+.tarjeta p {
+    color: #ccc;
+    padding: 0 15px;
+    line-height: 1.6;
+}
+
+/* NOSOTROS */
+
+.nosotros {
+    background: #202020;
+    padding: 100px 15%;
+    text-align: center;
+}
+
+.nosotros p:last-child {
+    color: #ccc;
+    line-height: 1.9;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* GALERIA */
+
+.galeria {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.fotos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.fotos img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* CONTACTO */
+
+.contacto {
+    background: #202020;
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.contacto p {
+    margin-bottom: 30px;
+    color: #ddd;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background: #080808;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2 {
+    color: var(--dorado);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #aaa;
+    margin: 12px 0;
+    font-size: 13px;
+}
+
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 768px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .contenedor-servicios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .fotos {
+        grid-template-columns: 1fr;
+    }
+
+    .fotos img {
+        height: 250px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .contenedor-servicios {
+        grid-template-columns: 1fr;
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+
+}

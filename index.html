@@ -1,12 +1,10 @@
 <!DOCTYPE html>
-<h lang="es">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>ALEX PINZON | Peluquería JAGG</title>
-
     <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -14,12 +12,11 @@
 
     <!-- MENU DE NAVEGACION -->
     <header>
-        <a href="#inicio" class="logo">
-            ALEX PINZON <span>JAGG</span>
-        </a>
+        <a href="#inicio" class="logo">ALEX PINZON <span>JAGG</span></a>
 
         <nav>
             <a href="#inicio">Inicio</a>
+            <a href="#duenio">El dueño</a>
             <a href="#servicios">Servicios</a>
             <a href="#galeria">Galería</a>
             <a href="#nosotros">Nosotros</a>
@@ -29,36 +26,41 @@
 
     <!-- PORTADA -->
     <section class="hero" id="inicio">
-
         <div class="hero-content">
-
             <p class="subtitulo">BELLEZA & ESTILO</p>
+            <h1>Tu belleza merece <span>algo extraordinario</span></h1>
+            <p>Descubre una experiencia de belleza diseñada especialmente para ti.</p>
+            <a href="#contacto" class="boton">RESERVAR CITA</a>
+        </div>
+    </section>
 
-            <h1>
-                Tu belleza merece
-                <span>algo extraordinario</span>
-            </h1>
+    <!-- EL DUEÑO -->
+    <section class="duenio" id="duenio">
 
+        <div class="duenio-fotos">
+            <img class="principal" src="img/alex-1.jpg" alt="Alex Pinzon">
+            <img src="img/alex-2.jpg" alt="Alex Pinzon trabajando">
+            <img src="img/alex-3.jpg" alt="Alex Pinzon en el salón">
+        </div>
+
+        <div class="duenio-texto">
+            <p class="subtitulo">EL DUEÑO</p>
+            <h2>Alex Pinzon</h2>
             <p>
-                Descubre una experiencia de belleza
-                diseñada especialmente para ti.
+                Soy Alex Pinzon, la persona detrás de Peluquería JAGG.
+                Mi objetivo es escucharte, asesorarte y encontrar
+                el estilo que mejor vaya contigo, para que salgas
+                del salón sintiéndote increíble.
             </p>
-
-            <a href="#contacto" class="boton">
-                RESERVAR CITA
-            </a>
-
+            <a href="#contacto" class="boton">RESERVA CONMIGO</a>
         </div>
 
     </section>
 
     <!-- SERVICIOS -->
     <section class="servicios" id="servicios">
-
         <p class="subtitulo">LO MEJOR PARA TI</p>
-
         <h2>Nuestros servicios</h2>
-
         <div class="contenedor-servicios">
 
             <article class="tarjeta">
@@ -98,73 +100,104 @@
             </article>
 
         </div>
-
     </section>
 
     <!-- NOSOTROS -->
     <section class="nosotros" id="nosotros">
-
         <div>
             <p class="subtitulo">CONÓCENOS</p>
-
             <h2>Tu belleza es nuestra pasión</h2>
-
             <p>
-                En Peluquería Jagg queremos ofrecerte
-                una experiencia única de belleza,
-                cuidado y estilo.
-
-                Nuestro objetivo es que cada visita
-                te haga sentir especial.
+                En Peluquería Jagg queremos ofrecerte una experiencia única
+                de belleza, cuidado y estilo. Nuestro objetivo es que cada
+                visita te haga sentir especial.
             </p>
         </div>
-
     </section>
 
     <!-- GALERIA -->
     <section class="galeria" id="galeria">
-
         <p class="subtitulo">NUESTRO TRABAJO</p>
-
         <h2>Galería de belleza</h2>
+        <p class="ayuda">Toca la flecha para ver el antes y el después</p>
 
         <div class="fotos">
-            <img src="img/cortes.jpg" alt="Trabajo de corte">
-            <img src="img/tinturas.jpg" alt="Trabajo de color">
-            <img src="img/peinados.jpg" alt="Trabajo de peinado">
-            <img src="img/manicure.jpg" alt="Trabajo de manicure">
-        </div>
 
+            <figure class="trabajo">
+                <img src="img/cortes-antes.jpg" alt="Antes del trabajo de corte" data-antes="img/cortes-antes.jpg" data-despues="img/cortes.jpg">
+                <span class="etiqueta">ANTES</span>
+                <button type="button" class="flecha" aria-label="Ver después">&#10095;</button>
+            </figure>
+
+            <figure class="trabajo">
+                <img src="img/tinturas-antes.jpg" alt="Antes del trabajo de color"
+                    data-antes="img/tinturas-antes.jpg" data-despues="img/tinturas.jpg">
+                <span class="etiqueta">ANTES</span>
+                <button type="button" class="flecha" aria-label="Ver después">&#10095;</button>
+            </figure>
+
+            <figure class="trabajo">
+                <img src="img/peinados-antes.jpg" alt="Antes del trabajo de peinado"
+                    data-antes="img/peinados-antes.jpg" data-despues="img/peinados.jpg">
+                <span class="etiqueta">ANTES</span>
+                <button type="button" class="flecha" aria-label="Ver después">&#10095;</button>
+            </figure>
+
+            <figure class="trabajo">
+                <img src="img/manicure-antes.jpg" alt="Antes del trabajo de manicure"
+                    data-antes="img/manicure-antes.jpg" data-despues="img/manicure.jpg">
+                <span class="etiqueta">ANTES</span>
+                <button type="button" class="flecha" aria-label="Ver después">&#10095;</button>
+            </figure>
+
+        </div>
     </section>
 
     <!-- CONTACTO -->
     <section class="contacto" id="contacto">
-
         <p class="subtitulo">ESTAMOS PARA TI</p>
-
         <h2>¿Lista para un nuevo look?</h2>
-
         <p>Reserva tu cita y déjanos consentirte.</p>
-
-        <a
-            href="https://wa.me/+573142478991 ?text=Hola%20Alex,%20quiero%20reservar%20una%20cita"
-            target="_blank"
-            class="boton">
-            RESERVAR POR WHATSAPP
-        </a>
-
+        <a href="https://wa.me/573142478991?text=Hola%20Alex,%20quiero%20reservar%20una%20cita" target="_blank" rel="noopener" class="boton">RESERVAR POR WHATSAPP</a>
     </section>
 
     <!-- PIE DE PAGINA -->
     <footer>
+        <div class="footer-contenido">
 
-        <h2>LUXURY BEAUTY</h2>
+            <!-- 1. Logo -->
+            <div class="footer-logo">
+                <a href="#inicio" class="logo">ALEX PINZON <span>JAGG</span></a>
+                <p>Tu belleza, nuestro arte.</p>
+            </div>
 
-        <p>Tu belleza, nuestro arte.</p>
+            <!-- 2. Redes sociales -->
+            <div class="footer-redes">
+                <h3>Síguenos en nuestras redes</h3>
+                <a href="https://www.instagram.com/TU_USUARIO" target="_blank" rel="noopener">
+                    <img src="img/instagram.png" alt="">Instagram
+                </a>
+                <a href="https://www.tiktok.com/@TU_USUARIO" target="_blank" rel="noopener">
+                    <img src="img/tiktok.png" alt="">TikTok
+                </a>
+            </div>
 
-        <p>© 2026 Luxury Beauty. Todos los derechos reservados.</p>
+            <!-- 3. Horarios y dirección -->
+            <div class="footer-horarios">
+                <h3>Horarios de atención</h3>
+                <p>Lunes a sábado: 00:00 a. m. - 00:00 p. m.</p>
+                <p>Domingos y festivos: 00:00 a. m. - 00:00 p. m.</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=TU+DIRECCION"
+                target="_blank" rel="noopener">&#128205; TU DIRECCIÓN (ver en el mapa)</a>
+            </div>
 
+        </div>
+
+        <div class="footer-final">
+            <p>© 2026 Peluquería JAGG - Todos los derechos reservados</p>
+        </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
-</h
+</html>

@@ -16,7 +16,7 @@
 
         <nav>
             <a href="#inicio">Inicio</a>
-            <a href="#duenio">El dueño</a>
+            <a href="#equipo">Equipo</a>
             <a href="#servicios">Servicios</a>
             <a href="#galeria">Galería</a>
             <a href="#nosotros">Nosotros</a>
@@ -27,34 +27,58 @@
     <!-- PORTADA -->
     <section class="hero" id="inicio">
         <div class="hero-content">
-            <p class="subtitulo">BELLEZA & ESTILO</p>
+            <p class="subtitulo">IMAGEN & ESTILO</p>
             <h1>Tu belleza merece <span>algo extraordinario</span></h1>
-            <p>Descubre una experiencia de belleza diseñada especialmente para ti.</p>
+            <p>Más de 20 años de experiencia para brindar la mejor atención a nuestros clientes. Descubre una experiencia de belleza diseñada especialmente para ti.</p>
             <a href="#contacto" class="boton">RESERVAR CITA</a>
         </div>
     </section>
 
-    <!-- EL DUEÑO -->
-    <section class="duenio" id="duenio">
+    <!-- EQUIPO DE TRABAJO -->
+    <section class="equipo" id="equipo">
+        <p class="subtitulo">CONÓCENOS</p>
+        <h2>Equipo de trabajo</h2>
 
-        <div class="duenio-fotos">
-            <img class="principal" src="img/alex-1.jpg" alt="Alex Pinzon">
-            <img src="img/alex-2.jpg" alt="Alex Pinzon trabajando">
-            <img src="img/alex-3.jpg" alt="Alex Pinzon en el salón">
+        <div class="carrusel">
+
+            <article class="integrante">
+                <img src="img/alex-1.jpg" alt="Alex Pinzon">
+                <div>
+                    <h3>Alexander Pinzón</h3>
+                    <p class="cargo">Dueño y estilista</p>
+                    <p>Alexander Pinzón es el fundador y principal estilista de Peluquería Jagg. Con más de 20 años de experiencia en el sector, se dedica a ofrecer servicios de calidad y atención personalizada.</p>
+                </div>
+            </article>
+
+            <article class="integrante" hidden>
+                <img src="img/equipo-2.jpg" alt="Rosalba Guerrero">
+                <div>
+                    <h3>Rosalba Guerrero</h3>
+                    <p class="cargo">Administradora</p>
+                    <p>Rosalba Guerrero es nuestra administradora, encargada de gestionar los aspectos operativos y administrativos de la peluquería, asegurando un funcionamiento eficiente y una experiencia cliente excepcional.</p>
+                </div>
+            </article>
+
+            <article class="integrante" hidden>
+                <img src="img/equipo-3.jpg" alt="Isabel Rodríguez">
+                <div>
+                    <h3>Isabel Rodríguez</h3>
+                    <p class="cargo">Manicurista</p>
+                    <p>Trabajo como manicurista y estoy muy agradecida por ser parte de esta familia... </p>
+                </div>
+            </article>
+
+            <article class="integrante completo" hidden>
+                <img src="img/equipo-completo.jpg" alt="Equipo completo de la peluquería">
+            </article>
+
+            <div class="controles">
+                <button type="button" id="anterior" aria-label="Integrante anterior">&#10094;</button>
+                <button type="button" id="siguiente" aria-label="Siguiente integrante">&#10095;</button>
+            </div>
         </div>
 
-        <div class="duenio-texto">
-            <p class="subtitulo">EL DUEÑO</p>
-            <h2>Alex Pinzon</h2>
-            <p>
-                Soy Alex Pinzon, la persona detrás de Peluquería JAGG.
-                Mi objetivo es escucharte, asesorarte y encontrar
-                el estilo que mejor vaya contigo, para que salgas
-                del salón sintiéndote increíble.
-            </p>
-            <a href="#contacto" class="boton">RESERVA CONMIGO</a>
-        </div>
-
+        
     </section>
 
     <!-- SERVICIOS -->
@@ -88,9 +112,15 @@
             </article>
 
             <article class="tarjeta">
-                <img src="img/manicure.jpg" alt="Manicure y pedicure">
+                <img src="img/manicure.jpg" alt="Manicure">
                 <h3>Manicure y pedicure</h3>
                 <p>Detalles que resaltan tu belleza.</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="img/pedicure.jpg" alt="Pedicure">
+                <h3>Pedicure</h3>
+                <p>Cuidado especial para tus pies.</p>
             </article>
 
             <article class="tarjeta">
@@ -98,6 +128,19 @@
                 <h3>Alisados</h3>
                 <p>Cabello suave, brillante y manejable.</p>
             </article>
+            
+            <article class="tarjeta">
+                <img src="img/maquillaje.jpg" alt="Maquillaje">
+                <h3>Maquillaje</h3>
+                <p>Resalta tu belleza en cada ocasión.</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="img/depilacion.jpg" alt="Depilación">
+                <h3>Depilación</h3>
+                <p>Resultados duraderos y piel suave.</p>
+            </article>
+
 
         </div>
     </section>
@@ -121,35 +164,13 @@
         <h2>Galería de belleza</h2>
         <p class="ayuda">Toca la flecha para ver el antes y el después</p>
 
-        <div class="fotos">
+        <div class="cinta-ventana">
+            <div class="cinta"></div>
+        </div>
 
-            <figure class="trabajo">
-                <img src="img/cortes-antes.jpg" alt="Antes del trabajo de corte" data-antes="img/cortes-antes.jpg" data-despues="img/cortes.jpg">
-                <span class="etiqueta">ANTES</span>
-                <button type="button" class="flecha" aria-label="Ver después">&#10095;</button>
-            </figure>
-
-            <figure class="trabajo">
-                <img src="img/tinturas-antes.jpg" alt="Antes del trabajo de color"
-                    data-antes="img/tinturas-antes.jpg" data-despues="img/tinturas.jpg">
-                <span class="etiqueta">ANTES</span>
-                <button type="button" class="flecha" aria-label="Ver después">&#10095;</button>
-            </figure>
-
-            <figure class="trabajo">
-                <img src="img/peinados-antes.jpg" alt="Antes del trabajo de peinado"
-                    data-antes="img/peinados-antes.jpg" data-despues="img/peinados.jpg">
-                <span class="etiqueta">ANTES</span>
-                <button type="button" class="flecha" aria-label="Ver después">&#10095;</button>
-            </figure>
-
-            <figure class="trabajo">
-                <img src="img/manicure-antes.jpg" alt="Antes del trabajo de manicure"
-                    data-antes="img/manicure-antes.jpg" data-despues="img/manicure.jpg">
-                <span class="etiqueta">ANTES</span>
-                <button type="button" class="flecha" aria-label="Ver después">&#10095;</button>
-            </figure>
-
+        <div class="controles">
+            <button type="button" id="atras" aria-label="Trabajo anterior">&#10094;</button>
+            <button type="button" id="adelante" aria-label="Trabajo siguiente">&#10095;</button>
         </div>
     </section>
 
@@ -158,7 +179,8 @@
         <p class="subtitulo">ESTAMOS PARA TI</p>
         <h2>¿Lista para un nuevo look?</h2>
         <p>Reserva tu cita y déjanos consentirte.</p>
-        <a href="https://wa.me/573142478991?text=Hola%20Alex,%20quiero%20reservar%20una%20cita" target="_blank" rel="noopener" class="boton">RESERVAR POR WHATSAPP</a>
+        <a href="https://wa.me/573142478991?text=Hola%20Alex,%20quiero%20reservar%20una%20cita"
+           target="_blank" rel="noopener" class="boton">RESERVAR POR WHATSAPP</a>
     </section>
 
     <!-- PIE DE PAGINA -->
@@ -167,28 +189,32 @@
 
             <!-- 1. Logo -->
             <div class="footer-logo">
-                <a href="#inicio" class="logo">ALEX PINZON <span>JAGG</span></a>
-                <p>Tu belleza, nuestro arte.</p>
+                <a href="#inicio">
+                    <img src="img/logo.jpg" alt="Alex Pinzón, imagen y estilo">
+                </a>
             </div>
 
             <!-- 2. Redes sociales -->
             <div class="footer-redes">
-                <h3>Síguenos en nuestras redes</h3>
-                <a href="https://www.instagram.com/TU_USUARIO" target="_blank" rel="noopener">
-                    <img src="img/instagram.png" alt="">Instagram
-                </a>
-                <a href="https://www.tiktok.com/@TU_USUARIO" target="_blank" rel="noopener">
-                    <img src="img/tiktok.png" alt="">TikTok
-                </a>
+                <div>
+                    <h3>Síguenos en nuestras redes</h3>
+                    <a href="https://www.instagram.com/jagg_alexpinzonpeluqueria?bqrl=MW1rOGpza2V1czlnYw%3D%3D" target="_blank" rel="noopener">
+                        <img src="img/instagram.png" alt="">Instagram
+                    </a>
+                </div>
+                <div>
+                    <a href="https://www.tiktok.com/@alexpinzon_peluqu" target="_blank" rel="noopener">
+                        <img src="img/tiktok.png" alt="">TikTok
+                    </a>
+                </div>
             </div>
 
             <!-- 3. Horarios y dirección -->
             <div class="footer-horarios">
                 <h3>Horarios de atención</h3>
-                <p>Lunes a sábado: 00:00 a. m. - 00:00 p. m.</p>
-                <p>Domingos y festivos: 00:00 a. m. - 00:00 p. m.</p>
-                <a href="https://www.google.com/maps/search/?api=1&query=TU+DIRECCION"
-                target="_blank" rel="noopener">&#128205; TU DIRECCIÓN (ver en el mapa)</a>
+                <p>Lunes a sábado: 06:15 a. m. - 07:00 p. m.</p>
+                <a href="https://maps.app.goo.gl/VB6N5zkTY24xpqEn6"
+                   target="_blank" rel="noopener">&#128205; Ubicación</a>
             </div>
 
         </div>

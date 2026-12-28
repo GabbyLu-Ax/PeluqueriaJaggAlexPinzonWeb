@@ -96,3 +96,15 @@ function mostrarIntegrante(numero) {
 
 document.getElementById('anterior').addEventListener('click', () => mostrarIntegrante(actualIntegrante - 1));
 document.getElementById('siguiente').addEventListener('click', () => mostrarIntegrante(actualIntegrante + 1));
+
+// SERVICIOS: tocar la tarjeta muestra u oculta la descripción
+const tarjetas = document.querySelectorAll('.tarjeta');
+
+tarjetas.forEach(tarjeta => {
+    tarjeta.addEventListener('click', () => {
+        const abrir = !tarjeta.classList.contains('activa');
+        tarjetas.forEach(otra => otra.classList.remove('activa'));
+        tarjeta.classList.toggle('activa', abrir);
+        if (!abrir) tarjeta.blur();
+    });
+});
